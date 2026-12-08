@@ -1,0 +1,13 @@
+# 認証情報・秘密鍵は絶対にコミットしない
+connections.toml
+*.p8
+*.pem
+*.key
+config/connection.toml
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
